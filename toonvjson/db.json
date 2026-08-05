@@ -1,0 +1,52 @@
+[
+  {
+    "employeeId": "E101",
+    "firstName": "Alex",
+    "lastName": "Johnson",
+    "age": 32,
+    "email": "alex.j@example.com",
+    "role": "Software Engineer",
+    "isActive": true,
+    "salary": 75000
+  },
+  {
+    "employeeId": "E102",
+    "firstName": "Maria",
+    "lastName": "Garcia",
+    "age": 28,
+    "email": "maria.g@example.com",
+    "role": "Product Manager",
+    "isActive": true,
+    "salary": 92000
+  },
+  {
+    "employeeId": "E103",
+    "firstName": "David",
+    "lastName": "Lee",
+    "age": 45,
+    "email": "david.l@example.com",
+    "role": "Data Analyst",
+    "isActive": false,
+    "salary": 60500
+  },
+  {
+    "employeeId": "E104",
+    "firstName": "Sarah",
+    "lastName": "Chen",
+    "age": 25,
+    "email": "sarah.c@example.com",
+    "role": "UX Designer",
+    "isActive": true,
+    "salary": 81000
+  },
+  {
+    "employeeId": "E105",
+    "firstName": "Omar",
+    "lastName": "Hassan",
+    "age": 51,
+    "email": "omar.h@example.com",
+    "role": "Financial Controller",
+    "isActive": false,
+    "salary": 95000
+  }
+]

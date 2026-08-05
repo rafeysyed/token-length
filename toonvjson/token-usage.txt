@@ -1,0 +1,16 @@
+[JSON]
+Prompt Tokens: 285
+Completion Tokens: 18
+
+[TOON]
+Prompt Tokens: 223
+Completion Tokens: 12
+
+[JSON NESTED]
+Prompt Tokens: 305
+Completion Tokens: 20
+
+[TOON NESTED]
+Prompt Tokens: 366
+Completion Tokens: 18
+
